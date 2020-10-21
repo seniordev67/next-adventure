@@ -8,8 +8,10 @@ export default function Custom() {
     <Layout>
       <Header title="A lonely, code-filled night: Your Turn!" />
       <br />
-      Want to add your own personality to the story? Fill out this form to be
-      added to the database!
+      <section>
+        Want to add your own personality to the story? Fill out this form to be
+        added to the database!
+      </section>
       <CharacterForm />
       Nah? <br />
       <Link href="/">
